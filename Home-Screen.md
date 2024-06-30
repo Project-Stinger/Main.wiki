@@ -6,4 +6,4 @@ The home screen shows
 - Motor RPM of all four motors
 - [[Firing Mode|Pusher Menu]]
 - Battery voltage and [[cell count|Battery Menu]]. Turns yellow or red during warning / empty
-- A small guide on how to enter the [[Menu]] and to select a profile
+- A small guide on how to enter the [[Menu]] and to [[select a profile|Profile Selection]]
