@@ -1,5 +1,7 @@
 The menu can be entered by pushing the joystick <kbd>Up</kbd> while on the home screen. The menu can be navigated with the joystick as well.
 
+![1719780225386](https://github.com/bastian2001/Stinger-Docs/assets/120202504/d3b152b9-1af8-4729-a339-02c33f1aeade)
+
 - <kbd>Right</kbd> enters into a submenu, starts changing the focused setting or starts the focused program (e.g. storage mode)
 - <kbd>Left</kbd> exits the current submenu or the currently selected setting
 - <kbd>Up</kbd> and down navigate through the settings, or change the value of one when entered
@@ -9,6 +11,7 @@ If the joystick seems to not register the moves properly, consider calibrating i
 > [!TIP]
 > Some settings are profile dependent, while others are global. Profiles (up to 5) can be used to quickly swap between e.g. burst and single shot modes. Profile dependent settings have a dot in the profile color on the right side, while global settings have a white dot on the right side.
 
+![1719780316853](https://github.com/bastian2001/Stinger-Docs/assets/120202504/91b9dc14-db1d-4d29-b129-56ed4b51a4c9)
 
 ## Main Menu
 - **Motors:** Contains settings about the motor speed and spinup sequence
