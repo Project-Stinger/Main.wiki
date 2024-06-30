@@ -1,6 +1,8 @@
 ![344493698-d3b152b9-1af8-4729-a339-02c33f1aeade](https://github.com/bastian2001/Stinger-Docs/assets/25935728/dd3cb116-ad5e-4d0b-935d-d1b2ec36f679)
 
-The home screen shows
+After booting up the blaster, you will be greeted with the home screen.
+
+The homescreen shows
 - The currently selected profile in the [[profile color|Profile Menu]] in the top left corner
 - The remaining amount of darts in the [[magazine|Magazine Menu]]
 - Motor RPM of all four motors
