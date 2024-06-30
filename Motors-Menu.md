@@ -1,3 +1,6 @@
+
+![1719780565034](https://github.com/bastian2001/Stinger-Docs/assets/120202504/616100b7-fd2c-4826-863b-c7fea43c492c)
+
 - **Target RPM Front:** The RPM of the front wheels during firing
 - **Idle Enabled:** While it is not firing, you can spin the motors, so they can spool up faster and more consistently
 - **Idle RPM:** The RPM of the motors while they are idling
