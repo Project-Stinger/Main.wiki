@@ -1,5 +1,3 @@
-# Menu
-
 The menu can be entered by pushing the joystick <kbd>Up</kbd> while on the home screen. The menu can be navigated with the joystick as well.
 
 - <kbd>Right</kbd> enters into a submenu, starts changing the focused setting or starts the focused program (e.g. storage mode)
