@@ -21,6 +21,7 @@
 				<ul>
 					<li>[[Joystick Calibration]]</li>
 					<li>[[Motor Remapping]]</li>
+					<li>[[Storage Mode]]</li>
 				</ul>
 			</li>
 		</ul>
