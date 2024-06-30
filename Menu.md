@@ -11,8 +11,6 @@ If the joystick seems to not register the moves properly, consider calibrating i
 > [!TIP]
 > Some settings are profile dependent, while others are global. Profiles (up to 5) can be used to quickly swap between e.g. burst and single shot modes. Profile dependent settings have a dot in the profile color on the right side, while global settings have a white dot on the right side.
 
-![1719780316853](https://github.com/bastian2001/Stinger-Docs/assets/120202504/91b9dc14-db1d-4d29-b129-56ed4b51a4c9)
-
 ## Main Menu
 - **Motors:** Contains settings about the motor speed and spinup sequence
 - **Pusher:** Contains settings about the pushing procedure, like burst or single shot
@@ -25,3 +23,5 @@ If the joystick seems to not register the moves properly, consider calibrating i
 - **Discard:** Discard current changes and exit the menu
 > [!NOTE]  
 > Some special programs automatically save the settings (e.g. motor remapping), so be sure to discard beforehand if you have some changes you do not want to be saved!
+
+![1719780316853](https://github.com/bastian2001/Stinger-Docs/assets/120202504/91b9dc14-db1d-4d29-b129-56ed4b51a4c9)
