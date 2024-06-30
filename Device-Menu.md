@@ -4,5 +4,5 @@
 - **Remap motors:** After a factory reset or disassembly, you need to make sure that the motors are mapped properly. Otherwise the dart may be accelerated incorrectly. Follow the instructions after starting the procedure for correct mapping.
 - **ESC Config:** You can configure settings of the internal ESC through a software called [BLHeliSuite32](https://github.com/bitdump/BLHeli/releases/tag/Rev32.10). To be able to connect from this software, start this mode. If you want to exit ESC Config, click disconnect in the BLHeliSuite32, press the trigger for 3s or cycle power from the battery.
 - **Joystick Calibration:** After a factory reset, or if you feel like the joystick is not read properly, you can do a calibration.
-- **Firmware Info:** See info on the firmware of the blaster, version and build date.
+- **Firmware Info:** See info on the firmware of the blaster: Version and build date.
 - **Factory Reset:** Reset the blaster to factory defaults. All settings will be wiped. Note that after a factory reset, you need to remap the motors again and you may have to do a joystick calibration.
