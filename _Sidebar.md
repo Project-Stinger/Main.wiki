@@ -23,10 +23,14 @@ Operation
 		</ul>
 	</li>
 </ul>
+
+
 Stinger V1 Hardware
 <ul>
 	<li>[[Battery compatibility]]</li>
 </ul>
+
+
 Knowledge Base
 <ul>
 	<li>[[User Guidelines]]</li>
