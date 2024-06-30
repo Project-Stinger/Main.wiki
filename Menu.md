@@ -4,7 +4,7 @@ The menu can be entered by pushing the joystick <kbd>Up</kbd> while on the home 
 
 - <kbd>Right</kbd> enters into a submenu, starts changing the focused setting or starts the focused program (e.g. storage mode)
 - <kbd>Left</kbd> exits the current submenu or the currently selected setting
-- <kbd>Up</kbd> and down navigate through the settings, or change the value of one when entered
+- <kbd>Up</kbd> and <kbd>Down</kbd> navigate through the settings, or change the value of one when entered
 
 If the joystick seems to not register the moves properly, consider calibrating it. This is especially necessary after a factory reset.
 
