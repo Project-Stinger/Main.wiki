@@ -12,7 +12,7 @@ If the joystick seems to not register the moves properly, consider calibrating i
 > Some settings are profile dependent, while others are global. Profiles (up to 5) can be used to quickly swap between e.g. burst and single shot modes. Profile dependent settings have a dot in the profile color on the right side, while global settings have a white dot on the right side.
 
 ## Main Menu
-- **Motors:** Contains settings about the motor speed and spinup sequence
+- **[[Motors|Motors Menu]]:** Contains settings about the motor speed and spinup sequence
 - **Pusher:** Contains settings about the pushing procedure, like burst or single shot
 - **Battery:** Battery parameters like cell count and warnings
 - **Magazine:** Set capacity and other magazine settings
