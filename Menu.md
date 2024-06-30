@@ -1,7 +1,5 @@
 The menu can be entered by pushing the joystick <kbd>Up</kbd> while on the home screen. The menu can be navigated with the joystick as well.
 
-![1719780225386](https://github.com/bastian2001/Stinger-Docs/assets/120202504/d3b152b9-1af8-4729-a339-02c33f1aeade)
-
 - <kbd>Right</kbd> enters into a submenu, starts changing the focused setting or starts the focused program (e.g. storage mode)
 - <kbd>Left</kbd> exits the current submenu or the currently selected setting
 - <kbd>Up</kbd> and <kbd>Down</kbd> navigate through the settings, or change the value of one when entered
