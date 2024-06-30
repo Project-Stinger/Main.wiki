@@ -13,12 +13,12 @@ If the joystick seems to not register the moves properly, consider calibrating i
 
 ## Main Menu
 - **[[Motors|Motors Menu]]:** Contains settings about the motor speed and spinup sequence
-- **Pusher:** Contains settings about the pushing procedure, like burst or single shot
-- **Battery:** Battery parameters like cell count and warnings
-- **Magazine:** Set capacity and other magazine settings
-- **Interface:** Change how you operate the blaster
-- **Profile:** Change parameters for *this* profile
-- **Device:** Set your name and contact, enable more profiles and more
+- **[[Pusher|Pusher Menu]]:** Contains settings about the pushing procedure, like burst or single shot
+- **[[Battery|Battery Menu]]:** Battery parameters like cell count and warnings
+- **[[Magazine|Magazine Menu]]:** Set capacity and other magazine settings
+- **[[Interface|Interface Menu]]:** Change how you operate the blaster
+- **[[Profile|Profile Menu]]:** Change parameters for *this* profile
+- **[[Device|Device Menu]]:** Set your name and contact, enable more profiles and more
 - **Save:** Save the current settings and exit the menu
 - **Discard:** Discard current changes and exit the menu
 > [!NOTE]  
