@@ -1,4 +1,5 @@
 Operation
+
 <ul>
 	<li>[[Home Screen]]</li>
 	<li>
@@ -23,13 +24,13 @@ Operation
 		</ul>
 	</li>
 </ul>
-
+<br>
 
 Stinger V1 Hardware
 <ul>
 	<li>[[Battery compatibility]]</li>
 </ul>
-
+<br>
 
 Knowledge Base
 <ul>
