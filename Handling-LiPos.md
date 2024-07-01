@@ -13,4 +13,4 @@
 
 ## Good practices
 - LiPos should be stored at typically 3.8V per cell when they are not used for a prolonged amount of time (e.g. 1 week). Stinger V1 has a [[special mode|Storage Mode]] for storage discharging. Both an empty and a full battery will lead to faster degradation.
-- If possible, take note of the internal resistance of the cells after the first few cycles. A significant increase in internal resistance of the cells is a good indicator of battery health. Higher = worse. Typically, new batteries are <5mOhm per cell when fully charged. Fully charged batteries typically have lower resistances than empty ones. The internal resistance of a cell at 3.7V should never exceed 30mOhm.
+- If possible, take note of the internal resistance of the cells after the first few cycles. A significant increase in internal resistance of the cells is a solid indicator of bad battery health. Higher = worse. Typically, new batteries are <5mOhm per cell when fully charged. Fully charged batteries typically have lower resistances than empty ones. The internal resistance of a cell at 3.7V should never exceed 30mOhm.
