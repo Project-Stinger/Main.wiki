@@ -24,13 +24,14 @@ Operation
 		</ul>
 	</li>
 </ul>
-<br>
+<br />
 
 Stinger V1 Hardware
 <ul>
 	<li>[[Battery compatibility]]</li>
+	<li>[[Power consumption]]</li>
 </ul>
-<br>
+<br />
 
 Knowledge Base
 <ul>
