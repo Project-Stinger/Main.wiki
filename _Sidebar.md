@@ -1,6 +1,6 @@
 ## Content
 
-Operation
+[[Getting started]]
 
 <ul>
 	<li>[[Home Screen]]</li>
