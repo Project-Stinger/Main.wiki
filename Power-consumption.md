@@ -4,8 +4,8 @@ In any case, it's best to turn Stinger off when you are not using it. But at lea
 
 ### While motors are off
 
-We measured a current of average 90mA. So this will discharge the battery in approx 7 to 8 hours.
+We measured a current average of 90mA. This will completely discharge a full battery within 7 hours. Keep in mind that if you have an [[inactivity alarm|Interface Menu]] set (this is the default), the battery will last much shorter. Depending on the beeping volume, this is usually about 1h or less.
 
 ### While motors are idling
 
-We measured a current of average 400mA. So this will discharge the battery in approx 1.5 to 2 hours.
+We measured a current of average 400mA when running at 3000 RPM. So this will discharge a full battery in approx 1.5h.
