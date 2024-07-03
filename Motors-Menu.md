@@ -11,6 +11,8 @@
 
 > **CAUTION:** Changing these settings can damage the motors, ESCs and the battery. Change these at your own risk. Test extensively before using them. These settings exist to give you the freedom to do with your blaster whatever you want, mostly when you do your own hardware mods. The defaults are internally tested and tuned to be safe while delivering maximum performance. You will probably not gain anything unless you changed the motors or something else.
 
+![image](https://github.com/bastian2001/Stinger-Docs/assets/120202504/e5596494-af68-49df-a9dd-6d0ea6b04ae8)
+
 - Min Throttle %: Minimum throttle for the motors to run at (unless they are off), e.g. to overcome glitching at low throttle. Overrides whatever the PID says.
 - P Gain: Proportional Gain for the PID controller, higher values make the system react faster but can lead to oscillations and overshoot.
 - I Gain: Integral Gain for the PID controller, higher values make the system react faster to long term errors and new setpoints but can lead to overshoot and low frequency oscillations.
