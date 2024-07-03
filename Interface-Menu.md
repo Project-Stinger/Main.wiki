@@ -4,4 +4,4 @@
 -   **# of profiles:** Number of enabled profiles to choose from on the main screen. More profiles can be useful but this comes at the cost of slower profile switching because more precision is needed on the joystick when selecting it.
 -   **Profile Angle Left/Right:** This defines the range over which the profile selection happens. A bigger range is usually easier to dial in, because it requires less precision, but this might come at the cost of reachability. See the graphic below for details
 
-![profile selection angle demo](profile selection.png)
+![profile selection](https://github.com/bastian2001/Stinger-Docs/assets/25935728/9ea4f0cd-ed62-4416-aa4b-c61861490c42)
