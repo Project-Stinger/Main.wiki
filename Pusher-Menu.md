@@ -1,5 +1,5 @@
 
-![1719780711801](https://github.com/bastian2001/Stinger-Docs/assets/120202504/8ecacc3c-2d02-4b97-b3e9-02108e3995f4)
+![image](https://github.com/bastian2001/Stinger-Docs/assets/120202504/e3ec628e-ecab-4dcc-85ae-ce5283f13ab1)
 
 - **Fire Mode:** The mode in which the pusher operates. 
 	- Single: The pusher will only push one dart per trigger pull.
