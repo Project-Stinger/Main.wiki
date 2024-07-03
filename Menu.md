@@ -22,7 +22,8 @@ If the joystick seems to not register the moves properly, consider calibrating i
 -   **[[Device|Device Menu]]:** Set your name and contact, enable more profiles and more
 -   **Save:** Save the current settings and exit the menu
 -   **Discard:** Discard current changes and exit the menu
-    > [!NOTE]  
-    > Some special programs automatically save the settings (e.g. motor remapping), so be sure to discard beforehand if you have some changes you do not want to be saved!
+
+> [!NOTE]  
+> Some special programs automatically save the settings (e.g. motor remapping), so be sure to discard beforehand if you have some changes you do not want to be saved!
 
 ![1719780316853](https://github.com/bastian2001/Stinger-Docs/assets/120202504/91b9dc14-db1d-4d29-b129-56ed4b51a4c9)
