@@ -1,4 +1,5 @@
-![344493698-d3b152b9-1af8-4729-a339-02c33f1aeade](https://github.com/bastian2001/Stinger-Docs/assets/25935728/dd3cb116-ad5e-4d0b-935d-d1b2ec36f679)
+
+![image](https://github.com/bastian2001/Stinger-Docs/assets/120202504/d94172e4-3a6b-4496-b6bd-cac08e40ac7b)
 
 After booting up the blaster, you will be greeted with the home screen.
 
