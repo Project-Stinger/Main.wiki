@@ -23,12 +23,14 @@ Operation
 			<li>[[Joystick Calibration]]</li>
 			<li>[[Motor Remapping]]</li>
 			<li>[[Storage Mode]]</li>
+			<li>[[Factory Reset]]</li>
 		</ul>
 	</li>
 </ul>
 <br />
 
 Stinger V1 Hardware
+
 <ul>
 	<li>[[Battery compatibility]]</li>
 	<li>[[Power consumption]]</li>
@@ -36,6 +38,7 @@ Stinger V1 Hardware
 <br />
 
 Knowledge Base
+
 <ul>
 	<li>[[User Guidelines]]</li>
 	<li>[[Handling LiPos]]</li>
