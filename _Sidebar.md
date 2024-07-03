@@ -43,3 +43,11 @@ Knowledge Base
 	<li>[[User Guidelines]]</li>
 	<li>[[Handling LiPos]]</li>
 </ul>
+
+[[Open-Source Licenses]]
+
+<ul>
+	<li>[[Adafruit GFX Library|Open-Source Licenses#Adafruit-GFX-Library]]</li>
+	<li>[[ElapsedMillis|Open-Source Licenses#ElapsedMillis]]</li>
+	<li>[[VL53L0X library for Arduino|Open-Source Licenses#VL53L0X-library-for-Arduino]]</li>
+</ul>
