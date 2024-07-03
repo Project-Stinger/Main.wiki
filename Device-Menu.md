@@ -1,4 +1,4 @@
-![image](https://github.com/bastian2001/Stinger-Docs/assets/120202504/a91105f3-7c05-4df8-9a65-d5ea5e27d897)
+![image](https://github.com/bastian2001/Stinger-Docs/assets/120202504/79ea8ac3-8028-41a6-90f2-ff1ee4fb95a4)
 
 - **Name and owner:** Change the name of the blaster, as well as owner contact and name. This info is displayed during boot. In case you lose the blaster, someone may be able to contact you through the provided phone number or email address and you have a chance of getting your blaster back.
 - **Remap motors:** After a factory reset or disassembly, you need to make sure that the motors are mapped properly. Otherwise the dart may be accelerated incorrectly. Follow the instructions after starting the procedure for correct mapping.
