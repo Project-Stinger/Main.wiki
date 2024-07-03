@@ -1,6 +1,6 @@
 ## Content
 
-[[Getting started]]
+[[Home|Getting started]]
 
 <ul>
 	<li>[[Home Screen]]</li>

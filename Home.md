@@ -1,3 +1,5 @@
+# Getting started
+
 Welcome to the Stinger documentation! See the right side for topics.
 
 -   See the [[User Guidelines]] for general information
