@@ -10,7 +10,7 @@ Welcome to the Stinger documentation! See the right side (below if you are on mo
 > [!NOTE]
 > Without an inserted magazine, the blaster will not fire by default, to prevent dry firing
 
-See [[Menu]] and change the settings to your liking. See [[Profile Selection]] to change the current profile, like Single or Burst mode.
+See [[Menu]] and change the settings to your liking. See [[Profile Selection]] to change the current profile, like Single or Burst mode. Check the [[Device Menu]] to change the info shown on bootup.
 
 ## Contact
 
