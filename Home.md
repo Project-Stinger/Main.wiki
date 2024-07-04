@@ -1,6 +1,6 @@
 # Getting started
 
-Welcome to the Stinger documentation! See the right side for topics.
+Welcome to the Stinger documentation! See the right side (below if you are on mobile) for topics.
 
 -   See the [[User Guidelines]] for general information
 -   Plug in a charged battery
