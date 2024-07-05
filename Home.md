@@ -4,13 +4,11 @@ Welcome to the Stinger documentation! See the right side (below if you are on mo
 
 -   See the [[User Guidelines]] for general information
 -   Plug in a charged battery
+-   Complete the setup process
 -   Insert a magazine with darts
 -   Have fun :)
 
-> [!NOTE]
-> Without an inserted magazine, the blaster will not fire by default, to prevent dry firing
-
-See [[Menu]] and change the settings to your liking. See [[Profile Selection]] to change the current profile, like Single or Burst mode. Check the [[Device Menu]] to change the info shown on bootup.
+See [[Menu]] and change the settings to your liking. See [[Profile Selection]] to change the current profile, like Single or Burst mode.
 
 ## Contact
 

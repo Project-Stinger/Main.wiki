@@ -1,4 +1,3 @@
-
 ![image](https://github.com/bastian2001/Stinger-Docs/assets/120202504/1ad4abd6-f7cf-460b-bf63-fcc86637bb60)
 
 Apart from the trigger, the joystick is the only input method. So it's important that it stays calibrated. Just like any potentiometer based joystick, our joystick can experience drift and inaccuracies that change over time. That's why there's a way to calibrate it so that the software knows the dead zone and all min and max values of the joystick.
@@ -7,6 +6,4 @@ To enter joystick calibration, go to [[Device Menu]], then Joystick Calibration.
 
 ### For Emergencies
 
-If your joystick does not work right, it might not be possible to go to the joystick calibration. In order to prevent your Stinger to be bricked in this way, there's a way to enter Joystick Calibration without going to it in the menu.
-
-Just hold the trigger while you plug in the battery and keep holding the trigger for 5 seconds.
+Since you need the joystick to enter the menu and select the joystick calibration, you may lock yourself out of the blaster, if it is calibrated incorrectly. To prevent this, you can enter joystick calibration by holding the trigger for 5 seconds during bootup. This will start the calibration process immediately.
