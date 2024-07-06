@@ -10,8 +10,8 @@
 <details>
 
 <summary>Expert</summary>
-![image](https://github.com/bastian2001/Stinger-Docs/assets/120202504/b6828639-9aff-4506-b717-8114e60727b4)
 
+![image](https://github.com/bastian2001/Stinger-Docs/assets/120202504/f5f0b885-d875-4930-89e4-b693ba70ba0b)
 
 -   **Min. Push ms:** Duration in ms the pusher is active (extended) for each dart. Too short values can lead to unreliable feeding (especially if the battery is close to empty). Too long values can heat up the solenoid unnecessarily. Increase this value when you use a 4S battery or any other less than 6S.
 -   **Min. Retract ms:** Duration in ms the pusher is inactive (retracted) after each dart. If set too short, the pusher may not have enough time to retract fully, leading to jams or missing a dart because the pusher is still extended or the mag is not fast enough. Longer values can be used to fire at a lower rate. Only relevant in Burst and Continuous mode.
