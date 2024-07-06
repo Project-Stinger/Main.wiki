@@ -12,4 +12,4 @@ See [[Menu]] and change the settings to your liking. See [[Profile Selection]] t
 
 ## Contact
 
-If you have any questions, or found a bug, please feel free to DM us through [Instagram](https://www.instagram.com/nerf.stinger/), [file an issue](https://github.com/bastian2001/Stinger-Docs/issues/new) here in the documentation repository, or send us an email to [sunbf6t3@duck.com](mailto:sunbf6t3@duck.com).
+If you have any questions, or found a bug, please feel free to DM us through [Instagram](https://www.instagram.com/nerf.stinger/), [file an issue](https://github.com/bastian2001/Stinger-Docs/issues/new) or [start a new discussion](https://github.com/bastian2001/Stinger-Docs/discussions/new/choose) here in the documentation repository, or send us an email to [sunbf6t3@duck.com](mailto:sunbf6t3@duck.com).
