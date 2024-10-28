@@ -6,7 +6,7 @@ The menu can be entered by pushing the joystick <kbd>Up-Right</kbd> while on the
 -   <kbd>Left</kbd> exits the current submenu or the currently selected setting
 -   <kbd>Up</kbd> and <kbd>Down</kbd> navigate through the settings, or change the value of one when entered
 
-If the joystick seems to not register the moves properly, consider calibrating it. This is especially necessary after a [[Factory Reset]].
+If the joystick seems to not register the moves properly, consider calibrating it.
 
 > [!TIP]
 > Some settings are profile dependent, while others are global. Profiles (up to 5) can be used to quickly swap between e.g. burst and single shot modes. Profile dependent settings have a dot in the profile color on the right side, while global settings have a white dot on the right side.
