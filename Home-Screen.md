@@ -1,5 +1,4 @@
-
-`_![StingerMenu-16](https://github.com/user-attachments/assets/5ac1c54f-e6a0-48e7-9d34-4f6d0435cdad)_`
+![StingerMenu-16](https://github.com/user-attachments/assets/5ac1c54f-e6a0-48e7-9d34-4f6d0435cdad) Menu
 
 After booting up the blaster and unlocking it from SAFE mode, you will be greeted with the homescreen.
 
