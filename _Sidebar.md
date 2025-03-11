@@ -2,6 +2,8 @@
 
 [[Getting started|Home]]
 
+Stinger Software
+
 <ul>
 	<li>[[Home Screen]]</li>
 	<li>
