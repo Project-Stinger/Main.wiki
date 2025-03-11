@@ -22,6 +22,7 @@ If the joystick seems to not register the moves properly, consider calibrating i
 -   **[[User Interface|User Interface Menu]]:** Change how you operate the blaster
 -   **[[Profile|Profile Menu]]:** Profile management
 -   **[[Device|Device Menu]]:** Boot Screen, Hardware Info, Safety settings and more
+-   **[[Tournament Mode]]:** Enter the tournament mode, where you can limit certain blaster settings
 -   **Save:** Save the current settings and exit the menu
 -   **Discard:** Discard current changes and exit the menu
 
