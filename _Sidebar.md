@@ -35,8 +35,9 @@ Stinger Hardware
 <ul>
 	<li>[[Battery compatibility]]</li>
 	<li>[[Power consumption]]</li>
-        <li>[[V2 Flywheels]]</li>
-        <li>[[3D printing files]]</li>
+	<li>[[V2 Flywheels]]</li>
+	<li>[[3D printing files]]</li>
+	<li>[[V1: Rapid Decay Upgrade|V1 Rapid Decay]]</li>
 </ul>
 <br />
 
