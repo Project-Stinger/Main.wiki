@@ -1,0 +1,1 @@
+[Download them here](https://github.com/bastian2001/Stinger-Docs/tree/main/3D%20Print%20files)
