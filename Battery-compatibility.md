@@ -18,4 +18,4 @@ https://www.gaoneng.shop/products/gaoneng-gnb-6s-22.2v-550mah-90c-xt30-lipo-batt
 
 https://www.gaoneng.shop/products/gaoneng-gnb-6s-22.2v-700mah-120c-xt30-lipo-battery
 
-![image](https://github.com/bastian2001/Stinger-Docs/assets/120202504/5123e22c-a48d-4086-a835-c5ee867e218b)
+
