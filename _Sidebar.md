@@ -10,10 +10,10 @@
 			<li>[[Motors Menu]]</li>
 			<li>[[Firing Menu]]</li>
 			<li>[[Battery Menu]]</li>
-			<li>[[Magazine Menu]]</li>
 			<li>[[Interface Menu]]</li>
 			<li>[[Profile Menu]]</li>
 			<li>[[Device Menu]]</li>
+			<li>[[Tournament Mode]]</li>
 		</ul>
 	</li>
 	<li>[[Profile Selection]]</li>
