@@ -35,6 +35,17 @@ furnished to do so, subject to the following conditions:
 The above copyright notice and this permission notice shall be included in all
 copies or substantial portions of the Software.
 
+# NeoPixelConnect
+
+[Source Code](https://github.com/MrYsLab/NeoPixelConnect?tab=AGPL-3.0-1-ov-file)
+
+GNU AFFERO GENERAL PUBLIC LICENSE
+Version 3, 19 November 2007
+
+Copyright (C) 2007 Free Software Foundation, Inc. <https://fsf.org/>
+Everyone is permitted to copy and distribute verbatim copies
+of this license document, but changing it is not allowed.
+
 # VL53L0X library for Arduino
 
 [Source Code](https://github.com/pololu/vl53l0x-arduino)

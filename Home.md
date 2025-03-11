@@ -1,6 +1,6 @@
 # Getting started
 
-Welcome to the Stinger documentation! See the right side (below if you are on mobile) for topics.
+Welcome to the Stinger documentation! See the right side (below if you are on mobile) for topics. This documentation is for firmware version 2.0.1. If you have an older version, please update to the latest version.
 
 -   See the [[User Guidelines]] for general information
 -   Plug in a charged battery
@@ -37,8 +37,6 @@ The joystick is not a button, don't try to press it too hard or it could break o
 If you reverse the battery's polarity, this should be protected. But you will still burn your battery terminals up, so they will have to be replaced. Always check polarity when plugging in.
 
 The internal fuse is to protect against battery overcurrents. If you find the blaster won't turn on, this could indicate a broken fuse. This can be fixed by either replacing the fuse or bridging the fuse with a (14-18awg) cable.
-
-
 
 ## Contact
 

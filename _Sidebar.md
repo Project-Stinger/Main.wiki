@@ -8,7 +8,7 @@
 		[[Menu]]
 		<ul>
 			<li>[[Motors Menu]]</li>
-			<li>[[Pusher Menu]]</li>
+			<li>[[Firing Menu]]</li>
 			<li>[[Battery Menu]]</li>
 			<li>[[Magazine Menu]]</li>
 			<li>[[Interface Menu]]</li>
