@@ -6,6 +6,14 @@ Tournament Mode lets you lock down the blaster to specific settings. This is use
 
 To exit Tournament Mode (this will also be shown before you enable it), you need to plug in the blaster via USB only. After a couple of seconds, the blaster will exit Tournament Mode with a harmonic melody (V2 only). It does not matter whether you plug in USB only to boot it up, or whether you plug in USB while the blaster is already running. It is important though, that you remove the battery.
 
+For V1: Undo all 8 screws of the lower left aluminum bar, and take the bar off. You will find the microcontroller wrapped in electrical tape. Plug in a USB-C cable there. Depending on the USB port you are plugging the blaster into, you might need to
+1. plug in a battery
+2. plug in the USB-C
+3. unplug the battery
+
+to get the blaster to run off USB power. On stronger USB ports, you can just plug the blaster in via USB directly.
+
+
 ### How to enable Tournament Mode
 
 [[/images/tournament-page1.jpg]]
