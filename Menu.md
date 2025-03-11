@@ -19,7 +19,7 @@ If the joystick seems to not register the moves properly, consider calibrating i
 -   **[[Motors|Motors Menu]]:** Contains settings about the motor speed and spinup sequence
 -   **[[Firing|Firing Menu]]:** Contains settings about the pushing procedure, like burst or single shot
 -   **[[Battery|Battery Menu]]:** Battery parameters like cell count and warnings
--   **[[User Interface|Interface Menu]]:** Change how you operate the blaster
+-   **[[User Interface|User Interface Menu]]:** Change how you operate the blaster
 -   **[[Profile|Profile Menu]]:** Profile management
 -   **[[Device|Device Menu]]:** Boot Screen, Hardware Info, Safety settings and more
 -   **Save:** Save the current settings and exit the menu

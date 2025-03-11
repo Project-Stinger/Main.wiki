@@ -5,7 +5,7 @@ After booting up the blaster and unlocking it from SAFE mode, you will be greete
 The homescreen shows
 
 -   The currently selected profile in the [[profile color|Profile Menu]] in the top left corner
--   The remaining amount of darts in the [[magazine|Magazine Menu]]
+-   The remaining amount of darts in the magazine
 -   Motor RPM of all four motors
 -   [[Firing Mode|Firing Menu]]
 -   Battery voltage and [[cell count|Battery Menu]]. Turns yellow or red during warning / empty
@@ -19,7 +19,7 @@ Move the joystick <kbd>Up-Right</kbd>, to enter the [[Menu]].
 
 [[/images/homescreen-dartcount.jpg]]
 
-You can manually adjust the amount of darts currently present in the magazine, by pushing the joystick <kbd>Up-Left</kbd> and then rotating it to the desired amount of darts. Clockwise for increase, and counter-clockwise for decrease. You can change the sensitivity in the [[Interface Menu]].
+You can manually adjust the amount of darts currently present in the magazine, by pushing the joystick <kbd>Up-Left</kbd> and then rotating it to the desired amount of darts. Clockwise for increase, and counter-clockwise for decrease. You can change the sensitivity in the [[User Interface Menu]].
 
 ## How to go into SAFE mode
 
