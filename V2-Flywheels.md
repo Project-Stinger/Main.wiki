@@ -5,9 +5,9 @@ Stinger V2 flywheels are quite evolved and took a lot of effort to fine tune.
 ### High Crush: Second Stage
 ![WhatsApp Image 2025-03-11 at 15 19 10](https://github.com/user-attachments/assets/1e3ae5f6-18a2-4e4e-8eea-079942030c81)
 
+## 3D Printing new wheels:
 
-For printing new flywheels, you must use some specific settings.
-Print them in PETG using slow print speeds (max 3mm^3 flow rate)
+Print them in PETG using slow print speeds (max 3mm^3 flow rate). Use a good calibrated printer.
 
 * Layer Height: 0.12mm
 * Wall Loops: 99
