@@ -1,7 +1,9 @@
 Stinger V2 flywheels are quite evolved and took a lot of effort to fine tune.
-
-![WhatsApp Image 2025-03-11 at 15 19 10](https://github.com/user-attachments/assets/1e3ae5f6-18a2-4e4e-8eea-079942030c81)
+### Low Crush: First Stage 
 ![WhatsApp Image 2025-03-11 at 15 18 01](https://github.com/user-attachments/assets/54ab20ca-87c3-47b5-9b1c-7b6f45117fc5)
+
+### High Crush: Second Stage
+![WhatsApp Image 2025-03-11 at 15 19 10](https://github.com/user-attachments/assets/1e3ae5f6-18a2-4e4e-8eea-079942030c81)
 
 
 For printing new flywheels, you must use some specific settings.
