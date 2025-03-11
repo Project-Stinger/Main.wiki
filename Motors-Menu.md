@@ -1,4 +1,4 @@
-![1719780565034](https://github.com/bastian2001/Stinger-Docs/assets/120202504/616100b7-fd2c-4826-863b-c7fea43c492c)
+[[/images/motors.jpg]]
 
 -   **Target RPM Front:** The RPM of the front wheels during firing
 -   **Idling:** While it is not firing, you can spin the motors, so they can spool up faster. V2 only: You can also have dynamic idle, where the motors will idle when the blaster is straight, but not when you point it up or down. Reduces noise and increases battery life.
