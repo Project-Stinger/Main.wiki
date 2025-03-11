@@ -20,7 +20,6 @@ Stinger Software
 	</li>
 	<li>[[Profile Selection]]</li>
 	<li>
-
 		Special Functions
 		<ul>
 			<li>[[Joystick Calibration]]</li>
