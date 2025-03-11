@@ -35,6 +35,7 @@ Stinger Hardware
 <ul>
 	<li>[[Battery compatibility]]</li>
 	<li>[[Power consumption]]</li>
+        <li>[[V2 Flywheels]]</li>
 </ul>
 <br />
 
