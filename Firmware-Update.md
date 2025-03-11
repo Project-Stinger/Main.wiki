@@ -21,7 +21,9 @@ Installing is pretty easy and safe. It does not require any extra software, no t
 3. Copy `firmware.V1.uf2` or `firmware.V2.uf2` to the USB drive, depending on your hardware version
 4. Stinger should boot back up automatically
 
-## Addendum V1 BOOT Button
+## Appendix: V1 BOOT Button
+
+To get to the BOOT button and the programming port, use a 2mm hex screw driver. Undo all 8 screws of the lower left aluminum bar, and take the bar off. You will find the microcontroller pictured below wrapped in electrical tape. Plug in a USB-C cable to attach the blaster to your PC.
 
 This is the BOOT button. You can either unwrap the electrical tape or press through it. Make sure not to squish the wires too hard. If you accidentally hit the RESET button, this is not a problem - it will just restart the blaster.
 
