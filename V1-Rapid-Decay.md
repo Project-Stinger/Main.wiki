@@ -2,7 +2,7 @@
 
 The solenoid current defines with how much force the solenoid is extended. More current = more force. After extending, you therefore want the current to drop to zero as fast as possible. On Stinger V1, the current decays slowly, because the only thing acting against the circulating current is the resistance of the solenoid coil together with the flyback diode.
 
-## The theory of the upgrade
+## The theory
 
 [[/images/v1-slow-decay.png]]
 
@@ -14,7 +14,7 @@ Now, we introduce another diode, placed inverted compared to the original diode.
 
 ## Why and why not?
 
--   Pro: Faster retract time -> faster rate of fire (more than 2x as fast)
+-   Pro: Faster retract time -> faster rate of fire (2x as fast)
 -   Con: High transient voltage at the MOSFET's drain -> choose a diode with a low reverse breakdown voltage, so that VBat + VDiode < 55V (the breakdown voltage of the MOSFET). Proceed at your own risk. In my view, the only thing that can break is the MOSFET, and that is cheap to replace (IRLZ44N recommended (yes, correct, irLz, not irFz), less than 1$).
 
 ## How do I get it?
@@ -49,3 +49,7 @@ Solder the capacitor across the two diodes (i.e. from the middle MOSFET pin to t
 Make sure all open contacts are individually covered with electrical tape. Then, wrap the whole package in electrical tape. Now is also a good time to test if nothing explodes.
 
 Reassemble the blaster and test if everything still works. If it does, you are done. If not, look for any shorts or bad solder joints. If you cannot find anything, ask for help in the Discord server.
+
+### Step 5: Enjoy
+
+While you have now enabled Stinger V1 to have rapid decay, auto timing is still not available on Stinger V1. That means, you need to manually decrease the retract time in the settings (Firing -> Expert -> Min. retract ms). A retract time of 20ms or less should be possible. Then, increase the Darts/s in the [[Firing Menu]]. On a full charge, I was able to get 40dps. You will probably not get these very high numbers because I used a rather high breakdown voltage diode. But you should be able to get 30dps or something similar.
