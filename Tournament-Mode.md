@@ -20,8 +20,8 @@ to get the blaster to run off USB power. On stronger USB ports, you can just plu
 
 -   **Max RPM:** Set a maximum RPM that is allowed. Max FPS cannot be set, as the FPS is not just dependent on RPM, but also dart type, BCAR etc. If a profile has an RPM higher than the set limit, this profile will be nerfed to that limit while in Tournament Mode.
 -   **Max DPS:** Set a maximum darts per second that is allowed. If a profile has a darts/s higher than the set limit, this profile will be nerfed to that limit while in Tournament Mode.
--   **Allow Semi-Auto:** If this is enabled, any profile using semi-auto will use single shot instead.
--   **Allow Full-Auto:** If this is enabled, any profile using full-auto will use single shot instead.
+-   **Allow Semi-Auto:** If this is disabled, any profile using semi-auto will use single shot instead.
+-   **Allow Full-Auto:** If this is disabled, any profile using full-auto will use single shot instead.
 -   **Invert Screen:** If this is enabled, the screen will be inverted while in Tournament Mode. This helps you see it when someone somehow exits Tournament Mode. If you disable this, the homescreen will have a dark blue background instead of black to indicate that you are in Tournament Mode.
 -   **Block Menu Access:** If this is enabled, the menu will be inaccessible. This means that you can not change any settings while in Tournament Mode. This is useful if you want to ensure that no one can change the settings during a tournament. If you disable this, you can still change settings while in Tournament Mode - but all the above limits will still apply.
 
