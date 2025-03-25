@@ -2,6 +2,7 @@
 
 -   **Target RPM Front:** The RPM of the front wheels during firing
 -   **Idling:** While it is not firing, you can spin the motors, so they can spool up faster. V2 only: You can also have dynamic idle, where the motors will idle when the blaster is straight, but not when you point it up or down. Reduces noise and increases battery life.
+-   **Idle only with mag:** When there is no mag inserted, the blaster will stop idling. V1 only: Setting is called "No mag no idle" because of limited screen space.
 -   **Preview Idle RPM:** Turn this setting on if you want to have the motors idle while you change the settings
 -   **Idle RPM:** The RPM of the motors while they are idling
 -   **F/R Ratio:** Ratio between front and rear wheel RPMs. Higher ratio = slower rear wheels. This can reduce strain on the darts as they are not accelerated as quickly in the rear wheels, while still maintaining a similar exit velocity.
