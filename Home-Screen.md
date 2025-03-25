@@ -30,7 +30,7 @@ After a competition round, you may want to put the blaster into SAFE mode. To do
 
 ## How to lock the joystick
 
-You can lock the joystick so you don't accidentally enter the menu by pushing it <kbd>Up</bkd> for 2 seconds. Unlocking is done the same way. The blaster now shows "LOCKED" in the lower right corner. V2 only: The blaster will also give a confirmation sound when locking or unlocking.
+You can lock the joystick so you don't accidentally enter the menu by pushing it <kbd>Up</kbd> for 2 seconds. Unlocking is done the same way. The blaster now shows "LOCKED" in the lower right corner. V2 only: The blaster will also give a confirmation sound when locking or unlocking.
 
 You can still switch profiles when the joystick is locked. Just select the profile like you normally would, but pull the trigger before you go back to the home screen (i.e. before you let go of the joystick).
 
