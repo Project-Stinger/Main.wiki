@@ -10,12 +10,12 @@ Installing is pretty easy and safe. It does not require any extra software, no t
 
 -   Coming from a working firmware since v2.0.0, choose one
     -   Easiest: Menu -> Device -> Firmware Info -> Enter FW Update Mode
-    -   Hold trigger button during boot, and press it again when the progress bar appears on `Firmware Update`
+    -   Hold trigger button while powering it up, and press it again when the progress bar appears on `Firmware Update`
 -   Alternative Stinger V1: Coming from v1 or broken firmware
     -   Hold the BOOT button while powering it up (accidentally pressing RESET doesn't erase anything - just restarts the blaster)
 -   Alternative Stinger V2: Coming from a broken firmware
     -   Screw off the top cover
-    -   Press the button on the PCB. It is located roughly 2cm to the right of the USB port. Take care to not short any components, best is to use something non-conductive like your finger or a wooden toothpick.
+    -   Press the button on the PCB while powering it up. It is located roughly 2cm to the right of the USB port. Take care to not short any components, best is to use something non-conductive like your finger or a wooden toothpick.
 
 2. Attach a USB cable to the PC, Stinger should appear as a USB drive
 3. Copy `firmware.V1.uf2` or `firmware.V2.uf2` to the USB drive, depending on your hardware version
